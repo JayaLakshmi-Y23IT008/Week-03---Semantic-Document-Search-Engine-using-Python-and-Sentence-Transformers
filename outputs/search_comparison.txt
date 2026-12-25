@@ -1,0 +1,33 @@
+LEXICAL VS SEMANTIC SEARCH COMPARISON
+=============================================
+
+QUERY: How can I create websites?
+
+LEXICAL SEARCH:
+Data Science and Visualization | Category: Data Science | Score: 1
+Python Programming Fundamentals | Category: Programming | Score: 0
+Machine Learning Essentials | Category: Artificial Intelligence | Score: 0
+
+SEMANTIC SEARCH:
+Web Development Bootcamp | Category: Web Development | Score: 0.4191
+Python Programming Fundamentals | Category: Programming | Score: 0.2138
+Database Management Workshop | Category: Database | Score: 0.1307
+
+Expected semantic result: Web Development Bootcamp
+
+QUERY: I want to learn how to build web pages.
+
+LEXICAL SEARCH:
+Web Development Bootcamp | Category: Web Development | Score: 2
+Python Programming Fundamentals | Category: Programming | Score: 1
+Cybersecurity Awareness | Category: Cybersecurity | Score: 1
+
+SEMANTIC SEARCH:
+Web Development Bootcamp | Category: Web Development | Score: 0.5378
+Python Programming Fundamentals | Category: Programming | Score: 0.3507
+Database Management Workshop | Category: Database | Score: 0.2526
+
+Expected semantic result: Web Development Bootcamp
+
+OBSERVATION:
+Lexical search relies on exact word overlap and may fail when paraphrases use different words to express the same idea. Semantic search uses embeddings to identify similarity in meaning.

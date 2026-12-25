@@ -1,0 +1,5 @@
+test_id,query,expected_category,actual_title,actual_category,similarity_score,display_decision,expected_display,threshold
+1,How can I build websites?,Web Development,Web Development Bootcamp,Web Development,0.5345,Yes,Yes,0.4
+2,I want to understand artificial intelligence models.,Artificial Intelligence,Machine Learning Essentials,Artificial Intelligence,0.5406,Yes,Yes,0.4
+3,How do I protect my online accounts?,Cybersecurity,Cybersecurity Awareness,Cybersecurity,0.4583,Yes,Yes,0.4
+4,What are the best restaurants for dinner?,Unrelated,Web Development Bootcamp,Web Development,0.0928,No,No,0.4

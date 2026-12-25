@@ -1,0 +1,19 @@
+COSINE SIMILARITY CALCULATIONS
+--------------------------------
+(1,0) vs (1,1): 0.7071
+(1,0) vs (0,1): 0.0000
+
+VECTOR SPACE COMPARISON
+------------------------
+
+V1: [1 0]
+Cosine Similarity: 1.0000
+Euclidean Distance: 0.0000
+
+V2: [0.8 0.2]
+Cosine Similarity: 0.9701
+Euclidean Distance: 0.2828
+
+V3: [0 1]
+Cosine Similarity: 0.0000
+Euclidean Distance: 1.4142

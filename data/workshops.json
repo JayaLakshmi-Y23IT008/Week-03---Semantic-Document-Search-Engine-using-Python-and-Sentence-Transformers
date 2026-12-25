@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Python Programming Fundamentals",
+    "category": "Programming",
+    "date": "2026-12-28",
+    "description": "Learn Python basics, variables, loops, functions, and beginner programming concepts."
+  },
+  {
+    "id": 2,
+    "title": "Machine Learning Essentials",
+    "category": "Artificial Intelligence",
+    "date": "2027-01-05",
+    "description": "Understand supervised learning, classification, regression, and basic machine learning models."
+  },
+  {
+    "id": 3,
+    "title": "Cloud Computing with AWS",
+    "category": "Cloud Computing",
+    "date": "2027-01-10",
+    "description": "Explore cloud services, virtual machines, storage, and deployment using AWS."
+  },
+  {
+    "id": 4,
+    "title": "Web Development Bootcamp",
+    "category": "Web Development",
+    "date": "2027-01-15",
+    "description": "Build interactive websites using HTML, CSS, JavaScript, and responsive design."
+  },
+  {
+    "id": 5,
+    "title": "Data Science and Visualization",
+    "category": "Data Science",
+    "date": "2027-01-20",
+    "description": "Analyze datasets, explore data patterns, and create visualizations using Python."
+  },
+  {
+    "id": 6,
+    "title": "Cybersecurity Awareness",
+    "category": "Cybersecurity",
+    "date": "2027-01-25",
+    "description": "Learn about online threats, secure passwords, phishing attacks, and data protection."
+  },
+  {
+    "id": 7,
+    "title": "Database Management Workshop",
+    "category": "Database",
+    "date": "2027-02-01",
+    "description": "Learn SQL queries, relational databases, database design, and data management."
+  },
+  {
+    "id": 8,
+    "title": "Deep Learning and Neural Networks",
+    "category": "Artificial Intelligence",
+    "date": "2027-02-08",
+    "description": "Explore neural networks, deep learning architectures, and applications of AI."
+  }
+]
